@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -161,6 +162,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-full flex flex-col bg-[#050508] text-[#F0F0FF]">
         <main className="flex-1">{children}</main>
+        <SpeedInsights />
       </body>
     </html>
   );
